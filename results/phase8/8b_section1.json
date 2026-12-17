@@ -1,0 +1,33 @@
+{
+ "k": 1,
+ "dtau": -0.501002004008016,
+ "evals_per_beta": [
+  40,
+  30,
+  25,
+  20,
+  20
+ ],
+ "optimizer": "nlopt LD_MMA",
+ "betas": [
+  4,
+  8,
+  16,
+  32,
+  64
+ ],
+ "E_start": 0.0005955862576693116,
+ "E_final_beta": 8.401302875671313e-05,
+ "E_binarized": 0.00022734165895232916,
+ "binarization": 0.9919706666468732,
+ "n_evals": 135,
+ "wall_s": 2420.2961361408234,
+ "provenance": {
+  "timestamp_utc": "2026-11-25T22:09:59+00:00",
+  "git_head": "68547d01777e2993ee6b886e9d47439025edeb46",
+  "code_dirty": true,
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "solver": "pcttd.fdfd (FDFD, TE Hz)"
+ }
+}
